@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+*.csv
+*.dta
+*.parquet
+inputs/*
+!inputs/SOURCES.tsv
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+scratch/
+.DS_Store

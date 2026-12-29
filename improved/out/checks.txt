@@ -1,0 +1,30 @@
+passed	T1 Table A1: labels read	10	10
+passed	T1 Table A1: codes in the numerically controlled row	24	24
+passed	T1 Table A1: every code has 6 or 8 digits	True	True
+passed	T1 Table A1: every range runs upward	True	True
+passed	T2 product codes classified as expected (hand list of 19)	0	0
+passed	T3 firm-years: same keys as the truth	0	0
+passed	T3 emp equal to the truth (firm-years that differ)	0	0
+passed	T3 emp_1 equal to the truth (firm-years that differ)	0	0
+passed	T3 H equal to the truth (firm-years that differ)	0	0
+passed	T3 S equal to the truth (firm-years that differ)	0	0
+passed	T3 SIRET without its leading zero gives SIREN 012345678	012345678	012345678
+passed	T4 automation imports: total equal to the plain sum of matching import rows	97767090	97767090
+passed	T4 spike year of each firm equal to the truth (firms that differ)	0	0
+passed	T4 firms with a spike	184	184
+passed	T4 tie firms resolved as the truth	6	6
+passed	T5 permanent sector equal to the truth (firms that differ)	0	0
+passed	T5 sample rows equal to the truth (rows in one only)	0	0
+passed	T5 customs-only firms with a spike: none in the sample	0	0
+passed	T5 sector-year cell = permanent sector and year	True	True
+passed	T5 spike dummies = year minus the true spike year (cells that differ)	0	0
+passed	T6 slopes: within estimator against dummy regression (largest gap)	1.49e-16	< 1e-8
+passed	T6 clustered SE (no factor): within against dummy regression (largest gap)	1.79e-14	< 1e-8
+passed	T7 net growth, Spike k=-2: estimate (SE) against planted value, |z| < 4	0.0188 (0.0078), z=-1.44	0.03
+passed	T7 net growth, Spike k=-1: estimate (SE) against planted value, |z| < 4	0.0385 (0.0080), z=-0.19	0.04
+passed	T7 net growth, Spike k=+0: estimate (SE) against planted value, |z| < 4	0.0465 (0.0069), z=-0.51	0.05
+passed	T7 net growth, Spike k=+1: estimate (SE) against planted value, |z| < 4	-0.0173 (0.0079), z=-0.92	-0.01
+passed	T7 net growth, Spike k=+2: estimate (SE) against planted value, |z| < 4	-0.0159 (0.0074), z=0.55	-0.02
+passed	T7 h - s = g on every row (largest gap)	5.6e-17	< 1e-12
+passed	T7 hiring minus separation slopes = net growth slopes (largest gap)	1.0e-06	< 1e-5
+29 of 29 checks passed. Made-up data: no number of the paper.

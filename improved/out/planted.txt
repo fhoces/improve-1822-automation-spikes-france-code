@@ -1,0 +1,7 @@
+caught	a annexe jobs kept (wrong filter)	2 checks failed: T3 emp equal to the truth (firm-years that differ); T3 emp_1 equal to the truth (firm-years that differ)
+caught	b firms matched on the first 8 digits of SIREN (wrong merge key)	10 checks failed: T3 firm-years: same keys as the truth; T3 SIRET without its leading zero gives SIREN 012345678; T4 spike year of each firm equal to the truth (firms that differ); T4 firms with a spike
+caught	c spike = first automation year, not the largest (wrong aggregation)	2 checks failed: T4 spike year of each firm equal to the truth (firms that differ); T5 spike dummies = year minus the true spike year (cells that differ)
+caught	d event time with the wrong sign (literal subscript)	5 checks failed: T5 spike dummies = year minus the true spike year (cells that differ); T7 net growth, Spike k=-2: estimate (SE) against planted value, |z| < 4; T7 net growth, Spike k=-1: estimate (SE) against planted value, |z| < 4; T7 net growth, Spike k=+1: estimate (SE) against planted value, |z| < 4
+caught	e product codes matched on 4 digits	4 checks failed: T2 product codes classified as expected (hand list of 19); T4 spike year of each firm equal to the truth (firms that differ); T4 tie firms resolved as the truth; T5 spike dummies = year minus the true spike year (cells that differ)
+caught	f year effects in place of sector-year effects	1 checks failed: T5 sector-year cell = permanent sector and year
+6 of 6 planted errors caught.

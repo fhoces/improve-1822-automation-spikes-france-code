@@ -1,0 +1,19 @@
+dep_var	term	coef	se_cluster_firm	n_obs	n_firms	r2_within
+Net growth rate	spike_-2	0.018786	0.007765	3604	288	0.0253
+Net growth rate	spike_-1	0.038514	0.007990	3604	288	0.0253
+Net growth rate	spike_+0	0.046491	0.006912	3604	288	0.0253
+Net growth rate	spike_+1	-0.017285	0.007943	3604	288	0.0253
+Net growth rate	spike_+2	-0.015940	0.007363	3604	288	0.0253
+Net growth rate	constant	0.000186		3604	288	0.0253
+Hiring rate	spike_-2	-0.003575	0.007996	3604	288	0.0080
+Hiring rate	spike_-1	0.020504	0.008361	3604	288	0.0080
+Hiring rate	spike_+0	0.023124	0.007001	3604	288	0.0080
+Hiring rate	spike_+1	-0.012650	0.007842	3604	288	0.0080
+Hiring rate	spike_+2	-0.014586	0.007657	3604	288	0.0080
+Hiring rate	constant	0.153010		3604	288	0.0080
+Separation rate	spike_-2	-0.022361	0.003314	3604	288	0.0415
+Separation rate	spike_-1	-0.018010	0.003152	3604	288	0.0415
+Separation rate	spike_+0	-0.023368	0.002631	3604	288	0.0415
+Separation rate	spike_+1	0.004636	0.002951	3604	288	0.0415
+Separation rate	spike_+2	0.001354	0.003080	3604	288	0.0415
+Separation rate	constant	0.152825		3604	288	0.0415

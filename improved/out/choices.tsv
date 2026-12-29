@@ -1,0 +1,22 @@
+choice	option chosen	place in the paper	switch in code/config.json
+event time of the spike dummies	Spike_t+k = 1 when year minus spike year = k (k<0 before the spike)	p. 16 text (t-2 and t-1 read as "before" the spike), Table 4; Equation 2 subscript read literally would reverse k	event_time
+size of an automation event	no threshold: the largest automation import year of each firm is its spike	p. 13 ("only the largest event for each firm"); footnote 17 sets 0.2 only for physical investment; pp. 22-23: "firms with a spike, i.e. firms that import automated intermediate goods at least once"	spike_threshold
+deflation of import values	none (nominal euros); a deflator file can be given	not stated for imports; footnote 15 deflates physical assets at the 2-digit level	deflator_file
+ties between years	earliest year	not stated	spike_tie
+years among which the spike is chosen	customs years 2002-2015 only (records of other years dropped when read; setting years), in or out of the regression sample	p. 13 (shares over "the period of analysis"); sample membership not stated	years; spike_years
+matching CN codes to Table A1	8-digit code: full match; 6-digit code: first 6 digits; range of 6-digit codes: inclusive; union of all labels	Table A1; p. 5 (8-digit CN codes)	hs_match
+which flows count	imports with positive value	p. 8 ("imports of intermediate goods")	(customs import_code)
+importer	at least one import of any good in 2002-2015	p. 9; p. 23	none
+continuing firm-year	employment at December 31 of t and of t-1 both positive	p. 9 ("continuing firms over two consecutive years")	continuing
+presence on December 31	principal job whose pay period ends on day 360 or later	footnote 12 (own indicator); DADS 360-day year, our reading	dec31_day
+pay-shift correction	a job with a negative start day is moved 30 days forward	footnote 12 quoting INSEE (2010); size not printed	payshift_days
+principal jobs	DADS filter = 1 (non-annexe)	footnote 11	principal_value
+NAF rev. 1 to rev. 2	majority of firms seen in 2007 and 2008 by 4-character class; no strict majority: largest group; tie: lowest rev. 2 class; no firm in both years: unmapped	footnote 6 ("solved manually")	naf_tie
+permanent sector	most frequent 2-digit division; several modes: the one of the latest year	footnote 7	sector_tie
+manufacturing filter	on the permanent division, 10 to 33	p. 5	manufacturing_divisions
+fixed effects	firm, and permanent 2-digit division x year	p. 16 (Equation 2)	none
+weights and outliers	none	not stated	none
+singletons	kept	not stated; a constant is printed	singletons
+standard errors	clustered by firm, factor G/(G-1) x (N-1)/(N-K), K = slopes + sector-year cells	Table 5 notes	se_factor
+constant	mean(y) minus mean(X) x slopes (effects normalised to mean zero)	Table 5 prints a constant; convention not stated	none
+column names of the real files	names of our made-up files; to be set for DADS Postes and the customs file	not printed	dads.columns, customs.columns

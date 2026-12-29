@@ -1,0 +1,4 @@
+file	public_address	date	sha256	note
+LEM-WP-2019-22.pdf	http://www.lem.sssup.it/WPLem/files/2019-22.pdf	2026-12-28	ab9cfae1055359916ec50ecbf60fe06a055b252bd8393c8eaa8ee10bd0dd543d	the paper; Table A1 (Appendix A, printed p. 29) is read from it
+dads/postes_YYYY.csv	not public: DADS Postes (INSEE), through CASD accreditation			not obtained
+customs/douanes_YYYY.csv	not public: DGDDI customs transactions, through CASD accreditation			not obtained

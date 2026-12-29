@@ -1,0 +1,10 @@
+Our code, never run on the authors' data.
+Table A1 entries read: 39 in 10 labels
+firm_years_in_dads	5148
+manufacturing	4257
+importers	3667
+continuing	3604
+firms with a spike (all firms in the files)	209
+sample firms with a spike	159
+NAF rev. 1 classes without a strict majority:
+  516K: no strict majority (13 of 26), mapped to 2822

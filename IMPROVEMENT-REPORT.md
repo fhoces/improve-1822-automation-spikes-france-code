@@ -63,3 +63,7 @@ Python 3.11 with pandas 2.2, numpy 1.26, scipy 1.13 and PyMuPDF 1.27. From the f
 - `improved/test/`: `make_fake.py` (made-up files with known answers), `test_all.py` (the checks), `planted.py` (the planted errors).
 - `improved/out/`: `checks.txt`, `planted.txt`, `choices.tsv`, and `made-up-run/` (outputs on made-up files, not results of the study).
 - `improved/inputs/SOURCES.tsv`: the inputs and where they are; none is in the repository.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.

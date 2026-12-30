@@ -5,8 +5,8 @@
 | Study | Threats and opportunities in the digital era: automation spikes and employment dynamics |
 | Authors | Giacomo Domini, Marco Grazzi, Daniele Moschella and Tania Treibich, 2019 (journal version: Research Policy 50(7), 2021) |
 | Version used | LEM Working Paper 2019/22, July 2019, http://www.lem.sssup.it/WPLem/files/2019-22.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.18 dollars at API list prices: 2.80 for the searches, the code and its checks and 3.38 for the second check and this repository |

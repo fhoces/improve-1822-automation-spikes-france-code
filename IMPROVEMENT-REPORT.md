@@ -6,13 +6,13 @@
 | Authors | Giacomo Domini, Marco Grazzi, Daniele Moschella and Tania Treibich, 2019 (journal version: Research Policy 50(7), 2021) |
 | Version used | LEM Working Paper 2019/22, July 2019, http://www.lem.sssup.it/WPLem/files/2019-22.pdf |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 3 of 6: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score after | 3 of 6: code written from the paper for the regression of Table 5, tested on made-up files; that is a second result, and the main result is at level 2; mark "our code, never run on the authors' data" (reworded on 31 December 2026, see the note of that date). Before: 3 of 6: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.18 dollars at API list prices: 2.80 for the searches, the code and its checks and 3.38 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code, and their data are confidential French administrative files. This repository adds code, written from the paper, that goes from the job records and the customs records the paper describes to the regressions of Table 5, whose headline is that net employment growth is 3.8 percentage points higher in the year of an automation spike. The code was tested on made-up files only, so the new score says that the method can now be run by anyone with access to the data, not that the number was reproduced.
+The authors published no code, and their data are confidential French administrative files. This repository adds code, written from the paper, that goes from the job records and the customs records the paper describes to the regressions of Table 5, whose headline in the working paper is that net employment growth is 3.8 percentage points higher in the year of an automation spike. The code was tested on made-up files only, so the new score says that the method can now be run by anyone with access to the data, not that the number was reproduced.
 
 ## 2. What the authors published
 The working paper and the journal article. No code, no data, no supplement. Searched on 28 December 2026: GitHub (three repository searches on the title words and the authors' names: nothing of the study), DataCite (title words, authors and the article's DOI: no candidate), one web search for a replication package (none). The journal's page of the article, checked earlier for the census in a browser, lists no supplement and no data statement. The census intake of 11 December 2026 had also searched Zenodo, OSF, Harvard Dataverse and the data centre's project page: nothing.
@@ -67,3 +67,9 @@ Python 3.11 with pandas 2.2, numpy 1.26, scipy 1.13 and PyMuPDF 1.27. From the f
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
+
+## Note of 31 December 2026: what the code covers
+
+Nothing in the code or the results of this repository changed. The journal article of 2021 was behind a paywall when this code was written, so the code follows the working paper of 2019. An open copy of the article was read on 31 December 2026. Its Table 5, without weights, gives 3.3 points where the working paper gives 3.8. Its main result is Table 6: 2.8 points, after weighting firms for the choice to automate. The code of this repository has no step for that weighting. The level with this improvement stays at 3 and rests on Table 5, a second result. The main result stays at level 2.
+
+31 December 2026: levels unchanged.

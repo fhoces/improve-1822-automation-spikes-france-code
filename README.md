@@ -4,8 +4,10 @@ LEM Working Paper 2019/22, July 2019; journal version in Research Policy 50(7), 
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**31 December 2026.** The study as published: 2 of 6. With this improvement: 3 of 6. The code covers Table 5 of the working paper of 2019: net employment growth 3.8 percentage points higher in the year of an automation spike. The journal article of 2021 was read on that day in an open copy. Its main result is Table 6, 2.8 points, which also weights firms for the choice to automate. This code does not have that step, so the level rests on a second result. The levels do not change. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the paper
-by the census project, for the main regression of the paper (Table 5: net growth, hiring and separation rates around an automation spike).
+by the census project, for the regression of Table 5 of the working paper, which is a second result of the journal article (Table 5: net growth, hiring and separation rates around an automation spike).
 **It holds code and no result.** The data are confidential French administrative files, so the code has been run only on made-up files, and no
 result was compared with the paper. **It has never run on the authors' data.**
 Everything is in `improved/`. It holds none of the authors' materials and no data.
